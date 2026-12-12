@@ -1,0 +1,46 @@
+{
+  "name": "@shubham242000/ui-practice",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "ui package",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "vite build"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shubham242000/ui-practice.git",
+    "directory": "packages/ui"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/language-core": "^3.4.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.2",
+    "vite-plugin-dts": "^5.1.2",
+    "vue": "^3.5.47"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
